@@ -28,7 +28,6 @@
     "zod": "^3.23.0",
     "@venture-sketch/types": "workspace:*",
     "@venture-sketch/api-client": "workspace:*",
-    "@venture-sketch/validators": "workspace:*",
     "@venture-sketch/theme": "workspace:*"
   },
   "devDependencies": {
@@ -38,8 +37,7 @@
     "typescript": "^5.3.0",
     "jest": "^29.0.0",
     "jest-expo": "~57.0.0",
-    "@venture-sketch/tsconfig": "workspace:*",
-    "@venture-sketch/eslint-config": "workspace:*"
+    "@venture-sketch/tsconfig": "workspace:*"
   },
   "jest": {
     "preset": "jest-expo"
