@@ -6,3 +6,9 @@ dist
 .env.*.local
 coverage
 .DS_Store
+
+# Keep local overrides out of Git. Only commit sanitized templates.
+.env.*
+!.env.example
+!.env.sample
+!.env.template
